@@ -186,6 +186,8 @@ address { font-style: normal; margin: 0 0 1.2em; }
 /* Dove siamo e orari */
 .where-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 64px; align-items: start; }
 .where-grid > div > p { color: var(--muted); }
+.where-grid > div > a + a { margin: 12px 0 0 16px; }
+@media (max-width: 480px) { .where-grid > div > .btn + .btn { margin-left: 0; } }
 .hours, .info-card { background: #fff; padding: 36px; border-top: 3px solid var(--accent); }
 .section-alt .info-card { box-shadow: 0 10px 30px rgba(31,28,25,.06); }
 .hours dl, .facts { margin: 0 0 1em; }

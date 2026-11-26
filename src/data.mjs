@@ -6,6 +6,8 @@ export const SITE_URL = process.env.COMING_SOON ? `${PUBLIC_URL}anteprima/` : PU
 export const REQUEST_EMAIL = 'info@locandaelisa.it';
 export const PHONE = '+39 377 3591831';
 export const PHONE_HREF = 'tel:+393773591831';
+// Scheda Google Business "Hotel Diffuso - Garnì della Locanda Elisa" (recensioni, foto, indicazioni)
+export const GOOGLE_URL = 'https://www.google.com/search?q=Hotel+Diffuso+-+Garn%C3%AC+della+Locanda+Elisa&hl=it';
 export const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Piazza+Centrale+11+38025+Dimaro+Folgarida+TN';
 
 export const LANGS = [

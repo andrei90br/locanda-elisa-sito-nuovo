@@ -2,7 +2,7 @@
 // Struttura e grafica riprese dal sito della Locanda dei Gemelli.
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { SITE_URL, REQUEST_EMAIL, PHONE, PHONE_HREF, MAPS_URL, LANGS, IMG, ROOMS, BAR_HOURS, PAGES } from './data.mjs';
+import { SITE_URL, REQUEST_EMAIL, PHONE, PHONE_HREF, MAPS_URL, GOOGLE_URL, LANGS, IMG, ROOMS, BAR_HOURS, PAGES } from './data.mjs';
 
 const ASSETS = new URL('./assets/', import.meta.url);
 export const e = (s) =>
@@ -71,6 +71,7 @@ function footer(c) {
         <img src="${c.root}assets/img/logo-bianco.svg" alt="Garnì della Locanda" width="168" height="166" loading="lazy">
         <p>${e(t.common.address)}</p>
         <p><a href="${PHONE_HREF}">${PHONE}</a><br><a href="mailto:${REQUEST_EMAIL}">${REQUEST_EMAIL}</a></p>
+        <p><a href="${GOOGLE_URL}" target="_blank" rel="noopener">${e(t.common.google)}</a></p>
       </div>
       <div>
         <p class="footer-title">${e(t.footer.stay)}</p>
@@ -218,6 +219,8 @@ function baseJsonLd(c) {
     image: abs(IMG.hero),
     telephone: '+393773591831',
     email: REQUEST_EMAIL,
+    hasMap: MAPS_URL,
+    sameAs: [GOOGLE_URL],
     numberOfRooms: 15,
     checkinTime: '14:00',
     checkoutTime: '11:00',
@@ -315,6 +318,7 @@ ${feature(c, h.bar, c.href(PAGES.bar), IMG.bar)}
           <p>${e(h.where.text)}</p>
           <address>${e(t.common.address)}<br><a href="${PHONE_HREF}">${PHONE}</a> · <a href="mailto:${REQUEST_EMAIL}">${REQUEST_EMAIL}</a></address>
           <a class="btn btn-outline" href="${MAPS_URL}" target="_blank" rel="noopener">${e(t.common.map)}</a>
+          <a class="btn btn-outline" href="${GOOGLE_URL}" target="_blank" rel="noopener">${e(t.common.google)}</a>
         </div>${hoursBox(c)}
       </div>
     </section>
@@ -442,6 +446,7 @@ ${feature(c, t.breakfast.counter, null, IMG.croissant, true)}
           <p>${e(b.visit.text)}</p>
           <address>${e(t.common.address)}</address>
           <a class="link-arrow" href="${MAPS_URL}" target="_blank" rel="noopener">${e(t.common.map)}</a>
+          <a class="link-arrow" href="${GOOGLE_URL}" target="_blank" rel="noopener">${e(t.common.google)}</a>
         </div>${hoursBox(c)}
       </div>
     </section>`;
