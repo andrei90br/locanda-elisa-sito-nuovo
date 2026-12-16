@@ -52,8 +52,34 @@
     return { arrival, departure, checkOrder };
   };
 
+  // Camera in base agli ospiti (adulti + bambini): 1-2 doppia, 3 tripla, 4 quadrupla.
+  // Le altre camere vengono nascoste; oltre 4 ospiti (più camere) restano tutte.
+  const setupRoomFilter = (form) => {
+    const adults = form.querySelector('[data-adults]');
+    const children = form.querySelector('[data-children]');
+    const room = form.querySelector('[data-apt-select]');
+    if (!adults || !room) return;
+    const apply = () => {
+      const total = (parseInt(adults.value, 10) || 0) + (children ? parseInt(children.value, 10) || 0 : 0);
+      const want = total >= 1 && total <= 4 ? String(Math.max(total, 2)) : null;
+      [...room.options].forEach((o) => {
+        if (!o.dataset.guests) return;
+        const off = want !== null && o.dataset.guests !== want;
+        o.hidden = off;
+        o.disabled = off;
+        if (want !== null && !off) room.value = o.value;
+      });
+      if (want === null && room.selectedOptions[0] && room.selectedOptions[0].disabled) room.value = '';
+    };
+    adults.addEventListener('change', apply);
+    if (children) children.addEventListener('change', apply);
+    return apply;
+  };
+
   document.querySelectorAll('[data-booking-bar]').forEach((bar) => {
     const d = setupDates(bar);
+    const f = setupRoomFilter(bar);
+    if (f) f();
     bar.addEventListener('submit', (e) => d && d.checkOrder(e));
   });
 
@@ -72,6 +98,8 @@
     set('[data-adults]', params.get('adulti'));
     set('[data-children]', params.get('bambini'));
     set('[data-apt-select]', params.get('camera'));
+    const roomFilter = setupRoomFilter(form);
+    if (roomFilter && form.querySelector('[data-adults]').value) roomFilter();
 
     const d = setupDates(form);
     form.addEventListener('submit', (e) => {

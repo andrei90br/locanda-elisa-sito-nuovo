@@ -156,6 +156,9 @@ function pageHero(c, h, image, pos, extra = '') {
     </section>`;
 }
 
+// data-guests: la camera giusta per il numero di ospiti (main.js mostra solo quella: 1-2 doppia, 3 tripla, 4 quadrupla)
+const roomOptions = (c) => ROOMS.map((r) => `<option data-guests="${r.beds}">${e(c.t.rooms.types[r.key].name)}</option>`).join('');
+
 function bookingBar(c) {
   const b = c.t.booking;
   const adults = [1, 2, 3, 4, 5, 6].map((n) => `<option${n === 2 ? ' selected' : ''}>${n}</option>`).join('');
@@ -164,9 +167,9 @@ function bookingBar(c) {
     <form class="booking-bar wrap" action="${c.href(PAGES.request)}" method="get" aria-label="${e(b.label)}" data-booking-bar>
       <label class="bb-field"><span>${e(b.arrival)}</span><input type="text" name="arrivo" placeholder="–" data-date data-arrival required></label>
       <label class="bb-field"><span>${e(b.departure)}</span><input type="text" name="partenza" placeholder="–" data-date data-departure required></label>
-      <label class="bb-field bb-small"><span>${e(b.adults)}</span><select name="adulti">${adults}</select></label>
-      <label class="bb-field bb-small"><span>${e(b.children)}</span><select name="bambini">${kids}</select></label>
-      <label class="bb-field bb-apt"><span>${e(c.t.request.form.room)}</span><select name="camera"><option value="">${e(c.t.request.form.any)}</option>${ROOMS.map((r) => `<option>${e(c.t.rooms.types[r.key].name)}</option>`).join('')}</select></label>
+      <label class="bb-field bb-small"><span>${e(b.adults)}</span><select name="adulti" data-adults>${adults}</select></label>
+      <label class="bb-field bb-small"><span>${e(b.children)}</span><select name="bambini" data-children>${kids}</select></label>
+      <label class="bb-field bb-apt"><span>${e(c.t.request.form.room)}</span><select name="camera" data-apt-select><option value="">${e(c.t.request.form.any)}</option>${roomOptions(c)}</select></label>
       <button class="btn btn-outline bb-submit" type="submit">${e(b.submit)}</button>
       ${bookLink(c, 'btn-accent bb-book')}
     </form>`;
@@ -502,7 +505,7 @@ export function request(c) {
   const t = c.t, q = t.request, f = q.form;
   const adults = [1, 2, 3, 4, 5, 6].map((n) => `<option>${n}</option>`).join('');
   const kids = [0, 1, 2, 3, 4].map((n) => `<option>${n}</option>`).join('');
-  const rooms = ROOMS.map((r) => `<option>${e(t.rooms.types[r.key].name)}</option>`).join('');
+  const rooms = roomOptions(c);
   const body = `
     <section class="page-title">
       <div class="wrap">
