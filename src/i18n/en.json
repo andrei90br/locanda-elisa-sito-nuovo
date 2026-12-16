@@ -10,7 +10,8 @@
     "where": "Where we are",
     "languages": "Language",
     "open": "Open menu",
-    "request": "Check availability"
+    "request": "Check availability",
+    "book": "Book online"
   },
   "booking": {
     "label": "Check room availability",

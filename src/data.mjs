@@ -8,6 +8,10 @@ export const PHONE = '+39 377 3591831';
 export const PHONE_HREF = 'tel:+393773591831';
 // Scheda Google Business "Hotel Diffuso - Garnì della Locanda Elisa" (recensioni, foto, indicazioni)
 export const GOOGLE_URL = 'https://www.google.com/search?q=Hotel+Diffuso+-+Garn%C3%AC+della+Locanda+Elisa&hl=it';
+// Booking engine RoomCloud (lo stesso usato da locandaelisa.it). Lingue supportate dal motore: it, en, de;
+// per le altre (pl) si apre in inglese.
+export const BOOKING_URL = 'https://booking.roomcloud.net/be/se2/hotel.jsp?hotel=16315';
+export const bookingHref = (lang) => `${BOOKING_URL}&lang=${['it', 'en', 'de'].includes(lang) ? lang : 'en'}`;
 export const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Piazza+Centrale+11+38025+Dimaro+Folgarida+TN';
 
 export const LANGS = [

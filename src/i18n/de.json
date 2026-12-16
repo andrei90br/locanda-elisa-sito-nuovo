@@ -10,7 +10,8 @@
     "where": "Lage",
     "languages": "Sprache",
     "open": "Menü öffnen",
-    "request": "Verfügbarkeit anfragen"
+    "request": "Verfügbarkeit anfragen",
+    "book": "Online buchen"
   },
   "booking": {
     "label": "Verfügbarkeit der Zimmer prüfen",

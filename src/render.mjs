@@ -2,7 +2,7 @@
 // Struttura e grafica riprese dal sito della Locanda dei Gemelli.
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
-import { SITE_URL, REQUEST_EMAIL, PHONE, PHONE_HREF, MAPS_URL, GOOGLE_URL, LANGS, IMG, ROOMS, BAR_HOURS, PAGES } from './data.mjs';
+import { SITE_URL, REQUEST_EMAIL, PHONE, PHONE_HREF, MAPS_URL, GOOGLE_URL, bookingHref, LANGS, IMG, ROOMS, BAR_HOURS, PAGES } from './data.mjs';
 
 const ASSETS = new URL('./assets/', import.meta.url);
 export const e = (s) =>
@@ -22,6 +22,8 @@ export function context(lang, t, pagePath) {
   return { lang, t, pagePath, root, href, asset };
 }
 
+// Link al booking engine RoomCloud nella lingua della pagina (si apre in una nuova scheda)
+const bookLink = (c, cls) => `<a class="btn ${cls}" href="${e(bookingHref(c.lang.code))}" target="_blank" rel="noopener">${e(c.t.nav.book)}</a>`;
 const roomHref = (c, r) => c.href(`${PAGES.rooms}${r.slug}/`);
 const requestHref = (c, r) => c.href(PAGES.request) + (r ? `?camera=${encodeURIComponent(c.t.rooms.types[r.key].name)}` : '');
 // url() dentro una variabile CSS si risolve rispetto a style.css (assets/css/): le foto locali vanno indicate da lì.
@@ -45,10 +47,11 @@ function header(c) {
       <nav class="nav" aria-label="${e(t.nav.label)}" data-nav>
           ${links}
           <a href="${href('')}#dove">${e(t.nav.where)}</a>
+          <a class="nav-narrow" href="${href(PAGES.request)}"${c.pagePath.startsWith(PAGES.request) ? ' aria-current="page"' : ''}>${e(t.nav.request)}</a>
         <div class="langs" aria-label="${e(t.nav.languages)}">${langSwitch(c)}</div>
-        <a class="btn btn-accent nav-cta" href="${href(PAGES.request)}">${e(t.nav.request)}</a>
+        ${bookLink(c, 'btn-accent nav-cta')}
       </nav>
-      <a class="btn btn-accent btn-sm header-cta" href="${href(PAGES.request)}">${e(t.nav.request)}</a>
+      ${bookLink(c, 'btn-accent btn-sm header-cta')}
       <button class="menu-toggle" type="button" aria-expanded="false" aria-label="${e(t.nav.open)}" data-menu-toggle><span></span><span></span></button>
     </div>
   </header>`;
@@ -164,7 +167,8 @@ function bookingBar(c) {
       <label class="bb-field bb-small"><span>${e(b.adults)}</span><select name="adulti">${adults}</select></label>
       <label class="bb-field bb-small"><span>${e(b.children)}</span><select name="bambini">${kids}</select></label>
       <label class="bb-field bb-apt"><span>${e(c.t.request.form.room)}</span><select name="camera"><option value="">${e(c.t.request.form.any)}</option>${ROOMS.map((r) => `<option>${e(c.t.rooms.types[r.key].name)}</option>`).join('')}</select></label>
-      <button class="btn btn-accent bb-submit" type="submit">${e(b.submit)}</button>
+      <button class="btn btn-outline bb-submit" type="submit">${e(b.submit)}</button>
+      ${bookLink(c, 'btn-accent bb-book')}
     </form>`;
 }
 
@@ -178,7 +182,8 @@ function roomCard(c, r) {
             <p class="apt-meta">${r.size ? `${r.size} m² · ` : ''}${e(fill(t.common.guests, { n: r.beds }))}</p>
             <p>${e(rt.beds)}</p>
             <div class="apt-actions">
-              <a class="btn btn-accent btn-sm" href="${requestHref(c, r)}">${e(t.common.request)}</a>
+              ${bookLink(c, 'btn-accent btn-sm')}
+              <a class="btn btn-outline btn-sm" href="${requestHref(c, r)}">${e(t.common.request)}</a>
               <a class="btn btn-outline btn-sm" href="${roomHref(c, r)}">${e(t.common.explore)}</a>
             </div>
           </div>
@@ -249,7 +254,10 @@ function finalCta(c, f) {
       <div class="wrap narrow center">
         <h2>${e(f.title)}</h2>
         <p class="lead">${e(f.text)}</p>
-        <a class="btn btn-accent" href="${c.href(PAGES.request)}">${e(f.cta)}</a>
+        <div class="actions center">
+          ${bookLink(c, 'btn-accent')}
+          <a class="btn btn-outline" href="${c.href(PAGES.request)}">${e(f.cta)}</a>
+        </div>
       </div>
     </section>`;
 }
@@ -264,6 +272,7 @@ export function home(c) {
         <p class="eyebrow">${e(h.hero.eyebrow)}</p>
         <h1>${e(h.hero.title)}</h1>
         <p class="lead">${e(h.hero.lead)}</p>
+        <div class="actions">${bookLink(c, 'btn-accent')}</div>
       </div>
     </section>
     ${bookingBar(c)}
@@ -351,7 +360,10 @@ export function rooms(c) {
         <div class="info-card">
           <h3>${e(p.goodTitle)}</h3>
           <ul class="checklist">${p.good.map((s) => `<li>${e(s)}</li>`).join('')}</ul>
-          <a class="btn btn-accent" href="${c.href(PAGES.request)}">${e(t.nav.request)}</a>
+          <div class="actions">
+            ${bookLink(c, 'btn-accent')}
+            <a class="btn btn-outline" href="${c.href(PAGES.request)}">${e(t.nav.request)}</a>
+          </div>
         </div>
       </div>
     </section>`;
@@ -385,7 +397,8 @@ ${r.size ? `            <div><dt>${e(p.size)}</dt><dd>${r.size} m²</dd></div>\n
             <div><dt>${e(p.beds)}</dt><dd>${e(rt.beds)}</dd></div>
           </dl>
           <ul class="checklist">${t.rooms.good.map((s) => `<li>${e(s)}</li>`).join('')}</ul>
-          <a class="btn btn-accent btn-block" href="${requestHref(c, r)}">${e(p.cta)}</a>
+          ${bookLink(c, 'btn-accent btn-block')}
+          <a class="btn btn-outline btn-block" href="${requestHref(c, r)}">${e(p.cta)}</a>
         </aside>
       </div>
     </section>
@@ -476,7 +489,8 @@ ${season(v.summer, 'section-alt')}
         <h2>${e(v.base.title)}</h2>
         <p class="lead">${e(v.base.text)}</p>
         <div class="actions center">
-          <a class="btn btn-accent" href="${c.href(PAGES.request)}">${e(t.nav.request)}</a>
+          ${bookLink(c, 'btn-accent')}
+          <a class="btn btn-outline" href="${c.href(PAGES.request)}">${e(t.nav.request)}</a>
           <a class="btn btn-outline" href="${c.href(PAGES.rooms)}">${e(t.nav.rooms)}</a>
         </div>
       </div>
