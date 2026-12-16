@@ -51,6 +51,9 @@ if (COMING) {
   writeFileSync(join(siteRoot, 'robots.txt'), 'User-agent: *\nDisallow: /\n');
 } else {
   writeFileSync(join(siteRoot, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${PUBLIC_URL}sitemap.xml\n`);
+  // Vecchio indirizzo dell'anteprima: rimanda alla home.
+  mkdirSync(join(siteRoot, 'anteprima'), { recursive: true });
+  writeFileSync(join(siteRoot, 'anteprima/index.html'), '<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../"><link rel="canonical" href="' + PUBLIC_URL + '"><title>Garnì della Locanda</title></head><body><a href="../">Garnì della Locanda</a></body></html>\n');
   writeFileSync(join(siteRoot, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 }
 writeFileSync(join(siteRoot, '.nojekyll'), '');
