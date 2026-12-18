@@ -28,8 +28,7 @@
     "map": "Otwórz w Mapach Google",
     "google": "Opinie w Google",
     "hoursTitle": "Godziny otwarcia baru Bottega Moderna",
-    "morning": "Rano",
-    "evening": "Po południu i wieczorem",
+    "openHours": "Bez przerwy",
     "everyDay": "Codziennie, otwarty także dla gości z zewnątrz",
     "guests": "{n} os.",
     "allRooms": "Wszystkie pokoje"
@@ -39,7 +38,7 @@
     "bar": "Bar",
     "discover": "Odkryj",
     "checkin": "Zameldowanie 14:00–23:00 · Wymeldowanie do 11:00",
-    "hours": "Codziennie 9:30–13:30 i 17:00–22:00 · Otwarty dla wszystkich"
+    "hours": "Codziennie 7:30–22:00 · Otwarty dla wszystkich"
   },
   "home": {
     "meta": {
@@ -90,7 +89,7 @@
       "eyebrow": "Bar Bottega Moderna",
       "title": "Nasz bar, otwarty dla wszystkich.",
       "text": "Na parterze znajduje się Bottega Moderna, bar naszego garnì: kawa rano, przerwa po nartach, drink wieczorem. Otwarty codziennie, także dla osób, które u nas nie nocują.",
-      "note": "Codziennie 9:30 – 13:30 · 17:00 – 22:00",
+      "note": "Codziennie 7:30 – 22:00",
       "cta": "Zobacz bar"
     },
     "exp": {
@@ -193,7 +192,7 @@
   "bar": {
     "meta": {
       "title": "Bottega Moderna, bar w Dimaro Folgarida otwarty dla wszystkich | Garnì della Locanda",
-      "description": "Bottega Moderna, bar Garnì della Locanda w Dimaro Folgarida, w którym podajemy też śniadanie: otwarty dla wszystkich, codziennie 9:30–13:30 i 17:00–22:00."
+      "description": "Bottega Moderna, bar Garnì della Locanda w Dimaro Folgarida, w którym podajemy też śniadanie: otwarty dla wszystkich, codziennie od 7:30 do 22:00."
     },
     "hero": {
       "eyebrow": "Bar",
@@ -208,11 +207,11 @@
     "pillars": [
       {
         "title": "Rano",
-        "text": "Od 9:30 do 13:30, na kawę i przerwę przed nartami lub po nich."
+        "text": "Od 7:30, na kawę i przerwę przed nartami lub po nich."
       },
       {
         "title": "Wieczorem",
-        "text": "Od 17:00 do 22:00, by odpocząć po całym dniu i wznieść toast na placu."
+        "text": "Do 22:00, by odpocząć po całym dniu i wznieść toast na placu."
       },
       {
         "title": "Codziennie",

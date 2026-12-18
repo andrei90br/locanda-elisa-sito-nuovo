@@ -28,8 +28,7 @@
     "map": "In Google Maps öffnen",
     "google": "Bewertungen auf Google",
     "hoursTitle": "Öffnungszeiten der Bar Bottega Moderna",
-    "morning": "Vormittag",
-    "evening": "Nachmittag und Abend",
+    "openHours": "Durchgehend geöffnet",
     "everyDay": "Täglich, auch für die Öffentlichkeit",
     "guests": "{n} Gäste",
     "allRooms": "Alle Zimmer"
@@ -39,7 +38,7 @@
     "bar": "Bar",
     "discover": "Entdecken",
     "checkin": "Check-in 14–23 Uhr · Check-out bis 11 Uhr",
-    "hours": "Täglich 9:30–13:30 und 17:00–22:00 Uhr · Auch für die Öffentlichkeit"
+    "hours": "Täglich 7:30–22:00 Uhr · Auch für die Öffentlichkeit"
   },
   "home": {
     "meta": {
@@ -90,7 +89,7 @@
       "eyebrow": "Bar Bottega Moderna",
       "title": "Unsere Bar, für alle geöffnet.",
       "text": "Im Erdgeschoss liegt Bottega Moderna, die Bar des Garnì: ein Kaffee am Morgen, eine Pause nach der Piste, ein Drink am Abend. Täglich geöffnet, auch für Gäste, die nicht bei uns wohnen.",
-      "note": "Täglich 9:30 – 13:30 · 17:00 – 22:00 Uhr",
+      "note": "Täglich 7:30 – 22:00 Uhr",
       "cta": "Bar entdecken"
     },
     "exp": {
@@ -193,7 +192,7 @@
   "bar": {
     "meta": {
       "title": "Bottega Moderna, Bar in Dimaro Folgarida für alle | Garnì della Locanda",
-      "description": "Bottega Moderna, die Bar des Garnì della Locanda in Dimaro Folgarida, mit Frühstück: für alle geöffnet, täglich 9:30–13:30 und 17:00–22:00 Uhr."
+      "description": "Bottega Moderna, die Bar des Garnì della Locanda in Dimaro Folgarida, mit Frühstück: für alle geöffnet, täglich von 7:30 bis 22:00 Uhr."
     },
     "hero": {
       "eyebrow": "Die Bar",
@@ -208,11 +207,11 @@
     "pillars": [
       {
         "title": "Vormittag",
-        "text": "Von 9:30 bis 13:30 Uhr, für Kaffee und eine Pause vor oder nach der Piste."
+        "text": "Ab 7:30 Uhr, für Kaffee und eine Pause vor oder nach der Piste."
       },
       {
         "title": "Abend",
-        "text": "Von 17:00 bis 22:00 Uhr, um den Tag ausklingen zu lassen und an der Piazza anzustoßen."
+        "text": "Bis 22:00 Uhr, um den Tag ausklingen zu lassen und an der Piazza anzustoßen."
       },
       {
         "title": "Täglich",

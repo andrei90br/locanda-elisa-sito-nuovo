@@ -211,8 +211,7 @@ function hoursBox(c) {
           <div class="hours">
             <h3>${e(t.hoursTitle)}</h3>
             <dl>
-              <div><dt>${e(t.morning)}</dt><dd>${BAR_HOURS[0].join(' – ')}</dd></div>
-              <div><dt>${e(t.evening)}</dt><dd>${BAR_HOURS[1].join(' – ')}</dd></div>
+              ${BAR_HOURS.map((h) => `<div><dt>${e(t.openHours)}</dt><dd>${h.join(' – ')}</dd></div>`).join('\n              ')}
             </dl>
             <p class="hours-season">${e(t.everyDay)}</p>
           </div>`;

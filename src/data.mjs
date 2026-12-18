@@ -45,7 +45,7 @@ export const ROOMS = [
 ];
 
 // Orari del bar Bottega Moderna (tutti i giorni, aperto anche al pubblico)
-export const BAR_HOURS = [['09:30', '13:30'], ['17:00', '22:00']];
+export const BAR_HOURS = [['07:30', '22:00']];
 
 // Pagine: chiave -> percorso (uguale in tutte le lingue)
 export const PAGES = {

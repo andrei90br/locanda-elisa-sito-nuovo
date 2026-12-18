@@ -28,8 +28,7 @@
     "map": "Apri in Google Maps",
     "google": "Recensioni su Google",
     "hoursTitle": "Orari del bar Bottega Moderna",
-    "morning": "Mattina",
-    "evening": "Pomeriggio e sera",
+    "openHours": "Orario continuato",
     "everyDay": "Tutti i giorni, aperto anche al pubblico",
     "guests": "{n} ospiti",
     "allRooms": "Tutte le camere"
@@ -39,7 +38,7 @@
     "bar": "Bar",
     "discover": "Scopri",
     "checkin": "Check-in 14:00–23:00 · Check-out entro le 11:00",
-    "hours": "Tutti i giorni 9:30–13:30 e 17:00–22:00 · Aperto anche al pubblico"
+    "hours": "Tutti i giorni 7:30–22:00 · Aperto anche al pubblico"
   },
   "home": {
     "meta": {
@@ -90,7 +89,7 @@
       "eyebrow": "Bar Bottega Moderna",
       "title": "Il nostro bar, aperto a tutti.",
       "text": "Al piano terra c'è Bottega Moderna, il bar del garnì: un caffè al mattino, una pausa dopo le piste, un drink la sera. Aperto tutti i giorni, anche a chi non dorme da noi.",
-      "note": "Tutti i giorni 9:30 – 13:30 · 17:00 – 22:00",
+      "note": "Tutti i giorni 7:30 – 22:00",
       "cta": "Scopri il bar"
     },
     "exp": {
@@ -193,7 +192,7 @@
   "bar": {
     "meta": {
       "title": "Bottega Moderna, bar a Dimaro Folgarida aperto a tutti | Garnì della Locanda",
-      "description": "Bottega Moderna, il bar del Garnì della Locanda a Dimaro Folgarida, dove si serve anche la colazione: aperto a tutti, tutti i giorni 9:30–13:30 e 17–22."
+      "description": "Bottega Moderna, il bar del Garnì della Locanda a Dimaro Folgarida, dove si serve anche la colazione: aperto a tutti, tutti i giorni dalle 7:30 alle 22:00."
     },
     "hero": {
       "eyebrow": "Il bar",
@@ -208,11 +207,11 @@
     "pillars": [
       {
         "title": "Mattina",
-        "text": "Dalle 9:30 alle 13:30, per il caffè e una pausa prima o dopo le piste."
+        "text": "Dalle 7:30, per il caffè e una pausa prima o dopo le piste."
       },
       {
         "title": "Sera",
-        "text": "Dalle 17:00 alle 22:00, per rientrare dalla giornata e brindare in piazza."
+        "text": "Fino alle 22:00, per rientrare dalla giornata e brindare in piazza."
       },
       {
         "title": "Tutti i giorni",

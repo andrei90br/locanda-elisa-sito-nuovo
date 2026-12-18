@@ -28,8 +28,7 @@
     "map": "Open in Google Maps",
     "google": "Google reviews",
     "hoursTitle": "Bottega Moderna bar opening hours",
-    "morning": "Morning",
-    "evening": "Afternoon and evening",
+    "openHours": "Open all day",
     "everyDay": "Every day, open to the public too",
     "guests": "{n} guests",
     "allRooms": "All rooms"
@@ -39,7 +38,7 @@
     "bar": "Bar",
     "discover": "Discover",
     "checkin": "Check-in 2–11 pm · Check-out by 11 am",
-    "hours": "Every day 9:30–13:30 and 17:00–22:00 · Open to the public"
+    "hours": "Every day 7:30–22:00 · Open to the public"
   },
   "home": {
     "meta": {
@@ -90,7 +89,7 @@
       "eyebrow": "Bottega Moderna bar",
       "title": "Our bar, open to everyone.",
       "text": "On the ground floor is Bottega Moderna, the garnì's bar: a coffee in the morning, a break after skiing, a drink in the evening. Open every day, also to those not staying with us.",
-      "note": "Every day 9:30 – 13:30 · 17:00 – 22:00",
+      "note": "Every day 7:30 – 22:00",
       "cta": "Discover the bar"
     },
     "exp": {
@@ -193,7 +192,7 @@
   "bar": {
     "meta": {
       "title": "Bottega Moderna, bar in Dimaro Folgarida open to everyone | Garnì della Locanda",
-      "description": "Bottega Moderna, the bar of Garnì della Locanda in Dimaro Folgarida, where breakfast is served too: open to everyone, every day 9:30–13:30 and 17:00–22:00."
+      "description": "Bottega Moderna, the bar of Garnì della Locanda in Dimaro Folgarida, where breakfast is served too: open to everyone, every day from 7:30 to 22:00."
     },
     "hero": {
       "eyebrow": "The bar",
@@ -208,11 +207,11 @@
     "pillars": [
       {
         "title": "Morning",
-        "text": "From 9:30 to 13:30, for coffee and a break before or after skiing."
+        "text": "From 7:30, for coffee and a break before or after skiing."
       },
       {
         "title": "Evening",
-        "text": "From 17:00 to 22:00, to unwind after the day and toast on the square."
+        "text": "Until 22:00, to unwind after the day and toast on the square."
       },
       {
         "title": "Every day",
