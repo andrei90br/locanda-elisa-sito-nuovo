@@ -179,7 +179,7 @@ function roomCard(c, r) {
   const t = c.t, rt = t.rooms.types[r.key];
   return `
         <article class="apt-card">
-          <a class="apt-media" href="${roomHref(c, r)}"><img src="${r.photos[0]}" alt="${e(rt.name)}" loading="lazy"></a>
+          <a class="apt-media" href="${roomHref(c, r)}"><img src="${c.asset(r.photos[0])}" alt="${e(rt.name)}" loading="lazy"></a>
           <div class="apt-body">
             <h3><a href="${roomHref(c, r)}">${e(rt.name)}</a></h3>
             <p class="apt-meta">${r.size ? `${r.size} m² · ` : ''}${e(fill(t.common.guests, { n: r.beds }))}</p>
@@ -409,7 +409,7 @@ ${r.size ? `            <div><dt>${e(p.size)}</dt><dd>${r.size} m²</dd></div>\n
       <div class="wrap">
         <h2 class="h3">${e(p.gallery)}</h2>
         <div class="gallery" data-gallery>
-          ${r.photos.map((src, i) => `<a href="${src}" class="gallery-item" data-lightbox><img src="${src}" alt="${e(fill(p.photo, { n: i + 1, name: rt.name }))}" loading="lazy"></a>`).join('\n          ')}
+          ${r.photos.map((src, i) => `<a href="${c.asset(src)}" class="gallery-item" data-lightbox><img src="${c.asset(src)}" alt="${e(fill(p.photo, { n: i + 1, name: rt.name }))}" loading="lazy"></a>`).join('\n          ')}
         </div>
       </div>
     </section>
