@@ -450,6 +450,7 @@ export function bar(c) {
     </section>
 ${feature(c, t.breakfast.room, null, IMG.breakfast)}
 ${feature(c, t.breakfast.counter, null, IMG.croissant, true)}
+${feature(c, t.breakfast.table, null, IMG.table)}
 
     <section class="quote"><div class="wrap narrow"><p>${e(b.quote)}</p></div></section>
 

@@ -187,6 +187,11 @@
       "eyebrow": "Al banco",
       "title": "Croissant e dolci.",
       "text": "Al banco trovi croissant e dolci, per partire carichi verso le piste, i sentieri o le ciclabili della valle."
+    },
+    "table": {
+      "eyebrow": "A tavola",
+      "title": "Una lunga tavola sotto le travi.",
+      "text": "Travi antiche, luci calde e il paesaggio innevato alla parete: la nostra sala apparecchiata, pronta ad accogliere gli ospiti a tavola."
     }
   },
   "bar": {

@@ -187,6 +187,11 @@
       "eyebrow": "An der Theke",
       "title": "Croissants und Gebäck.",
       "text": "An der Theke finden Sie Croissants und Gebäck, damit Sie gestärkt auf Pisten, Wanderwege oder Radwege des Tals starten."
+    },
+    "table": {
+      "eyebrow": "Zu Tisch",
+      "title": "Eine lange Tafel unter alten Balken.",
+      "text": "Alte Holzbalken, warmes Licht und eine verschneite Landschaft an der Wand: unser gedeckter Speisesaal, bereit, die Gäste am Tisch zu empfangen."
     }
   },
   "bar": {
