@@ -110,3 +110,5 @@ h1 { font-size: clamp(2.5rem, 5.4vw, 4.4rem); }
   .feature { gap: 20px; margin-bottom: 48px; }
   .feature-media { min-height: 0; }
 }
+/* Home: nel riquadro arrotondato la foto intera della facciata (senza bordi sfumati) */
+.hero-home::after { background: var(--bg3, var(--bg)) center 62% / cover no-repeat; }

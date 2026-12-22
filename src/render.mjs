@@ -277,7 +277,7 @@ function finalCta(c, f) {
 export function home(c) {
   const t = c.t, h = t.home;
   const body = `
-    <section class="hero hero-home" style="${bg(c, IMG.heroFade)}; ${bg(c, IMG.heroBlur).replace('--bg:', '--bg2:')}">
+    <section class="hero hero-home" style="${bg(c, IMG.heroFade)}; ${bg(c, IMG.heroBlur).replace('--bg:', '--bg2:')}; ${bg(c, IMG.hero).replace('--bg:', '--bg3:')}">
       <div class="wrap hero-inner">
         <p class="eyebrow">${e(h.hero.eyebrow)}</p>
         <h1>${e(h.hero.title)}</h1>
