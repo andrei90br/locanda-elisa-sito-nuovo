@@ -108,12 +108,19 @@ function footer(c) {
   </footer>`;
 }
 
+// Proposte di stile (anteprima): STILE=a o STILE=b node build.mjs aggiunge un foglio di stile sopra style.css
+const STILI = {
+  a: { id: 'a', fonts: 'https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap' },
+  b: { id: 'b', fonts: 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap' },
+};
+const STILE = STILI[process.env.STILE] || null;
+
 export function layout(c, { title, description, image, body, jsonld }) {
   const canonical = SITE_URL + c.lang.path + c.pagePath;
   const alternates = LANGS.map((l) => `  <link rel="alternate" hreflang="${l.code}" href="${SITE_URL}${l.path}${c.pagePath}">`).join('\n');
   const noindex = process.env.COMING_SOON || process.env.NOINDEX;
   return `<!doctype html>
-<html lang="${c.lang.code}">
+<html lang="${c.lang.code}"${STILE ? ` class="stile-${STILE.id}"` : ''}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -131,8 +138,9 @@ ${alternates}
   <link rel="apple-touch-icon" href="${c.root}assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="${STILE ? STILE.fonts : 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap'}" rel="stylesheet">
   <link rel="stylesheet" href="${c.root}assets/css/style.css?v=${ver('css/style.css')}">
+${STILE ? `  <link rel="stylesheet" href="${c.root}assets/css/stile-${STILE.id}.css?v=${ver(`css/stile-${STILE.id}.css`)}">\n` : ''}
 ${jsonld ? `  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>\n` : ''}</head>
 <body>${header(c)}
   <main id="main">${body}
@@ -293,8 +301,8 @@ export function home(c) {
       </div>
     </section>
 ${feature(c, h.stay, c.href(PAGES.rooms), ROOMS[0].photos[0])}
-${feature(c, h.breakfast, c.href(PAGES.bar) + '#colazione', IMG.breakfast, true)}
-${feature(c, h.bar, c.href(PAGES.bar), IMG.bar)}
+${feature(c, h.bar, c.href(PAGES.bar), IMG.bar, true)}
+${feature(c, h.breakfast, c.href(PAGES.bar) + '#colazione', IMG.breakfast)}
 
     <section class="section">
       <div class="wrap section-head">
