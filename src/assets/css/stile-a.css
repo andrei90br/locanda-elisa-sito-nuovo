@@ -1,4 +1,4 @@
-/* PROPOSTA A "Bosco e zafferano": chiara, verde abete + giallo zafferano, titoli sans,
+/* Stile "Bosco e zafferano" (scelto 2026-12-22): chiaro, verde abete + giallo zafferano, titoli sans,
    hero divisa (testo a sinistra, foto a destra), angoli arrotondati. Si carica sopra style.css. */
 :root {
   --paper: #f6f4ee;
@@ -30,18 +30,17 @@ h1 { font-size: clamp(2.5rem, 5.4vw, 4.4rem); }
 .btn-outline:hover { background: var(--pine); }
 .link-arrow { text-transform: none; letter-spacing: 0; font-size: 1rem; color: var(--pine); }
 
-/* Header chiaro con logo scuro */
-.site-header { background: rgba(246,244,238,.94); color: var(--ink); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-.brand img { filter: invert(1); height: 72px; }
+/* Header scuro quasi nero (verde notte), logo bianco: richiesta di Andrei 2026-12-22 */
+.site-header { background: #0f1a15; color: #fff; border-bottom: 1px solid rgba(255,255,255,.08); }
+.brand img { height: 72px; }
 .header-inner { min-height: 92px; }
 .site-header.is-scrolled .brand img { height: 56px; }
-.nav > a:not(.btn) { text-transform: none; letter-spacing: 0; font-size: .98rem; opacity: 1; }
-.nav > a:not(.btn):hover, .nav > a[aria-current] { color: var(--accent-dark); }
+.nav > a:not(.btn) { text-transform: none; letter-spacing: 0; font-size: .98rem; opacity: .88; }
+.nav > a:not(.btn):hover, .nav > a[aria-current] { color: #f0bf5c; opacity: 1; }
 .nav > a[aria-current] { box-shadow: inset 0 -2px 0 var(--accent); }
 @media (max-width: 1180px) {
-  .menu-toggle span { background: var(--ink); }
-  .nav { background: var(--paper); border-top: 1px solid var(--line); }
-  .nav > a:not(.btn) { border-bottom-color: var(--line); }
+  .nav { background: #0f1a15; border-top: 1px solid rgba(255,255,255,.1); }
+  .nav > a:not(.btn) { border-bottom-color: rgba(255,255,255,.1); }
 }
 
 /* Hero divisa: testo su fondo verde a sinistra, foto arrotondata a destra */

@@ -108,12 +108,12 @@ function footer(c) {
   </footer>`;
 }
 
-// Proposte di stile (anteprima): STILE=a o STILE=b node build.mjs aggiunge un foglio di stile sopra style.css
+// Stile "Bosco e zafferano" (scelto da Andrei il 2026-12-22, diverso dalla Locanda dei Gemelli):
+// stile-a.css si carica sopra style.css. STILE=gemelli node build.mjs rigenera il vecchio aspetto.
 const STILI = {
   a: { id: 'a', fonts: 'https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap' },
-  b: { id: 'b', fonts: 'https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap' },
 };
-const STILE = STILI[process.env.STILE] || null;
+const STILE = process.env.STILE === 'gemelli' ? null : STILI.a;
 
 export function layout(c, { title, description, image, body, jsonld }) {
   const canonical = SITE_URL + c.lang.path + c.pagePath;

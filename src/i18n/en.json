@@ -48,7 +48,7 @@
     "hero": {
       "eyebrow": "Dimaro Folgarida · Val di Sole · Trentino",
       "title": "In the centre of Dimaro, 5 minutes from the ski slopes.",
-      "lead": "15 double, triple and quadruple rooms with private bathroom on Piazza Centrale in Dimaro Folgarida: the ski bus takes you to the slopes in 5 minutes. Breakfast and our Bottega Moderna bar on the ground floor."
+      "lead": "15 double, triple and quadruple rooms with private bathroom on Piazza Centrale in Dimaro Folgarida: the ski bus takes you to the slopes in 5 minutes. We welcome you like at home, and on the ground floor there's our Bottega Moderna bar, from morning coffee to aperitivo."
     },
     "proof": [
       {
@@ -60,12 +60,12 @@
         "text": "By ski bus, from the centre of Dimaro"
       },
       {
-        "title": "Breakfast",
-        "text": "Or half board, as you prefer"
+        "title": "Welcome",
+        "text": "Check-in from 14:00 to 23:00 and tips on slopes and trails"
       },
       {
         "title": "Bottega Moderna bar",
-        "text": "Every day, open to the public too"
+        "text": "From coffee to aperitivo, every day from 7:30 to 22:00"
       }
     ],
     "intro": {
@@ -76,7 +76,7 @@
     "stay": {
       "eyebrow": "The rooms",
       "title": "Simple and wooden, the Trentino way.",
-      "text": "Double, triple and quadruple rooms with exposed beams and wooden furniture, private bathroom with bath or shower, TV and Wi-Fi. Bed and breakfast or half board.",
+      "text": "Double, triple and quadruple rooms with exposed beams and wooden furniture, private bathroom with bath or shower, TV and Wi-Fi. Bed and breakfast or half board, with a buffet dinner just for our guests.",
       "cta": "Discover the rooms"
     },
     "breakfast": {
@@ -87,8 +87,8 @@
     },
     "bar": {
       "eyebrow": "Bottega Moderna bar",
-      "title": "Our bar, open to everyone.",
-      "text": "On the ground floor is Bottega Moderna, the garnì's bar: a coffee in the morning, a break after skiing, a drink in the evening. Open every day, also to those not staying with us.",
+      "title": "From coffee to aperitivo, every day.",
+      "text": "On the ground floor is Bottega Moderna, the garnì's bar: coffee in the morning, a break after skiing and an aperitivo in the evening, with a glass of wine or a spritz. Open every day, also to those not staying with us.",
       "note": "Every day 7:30 – 22:00",
       "cta": "Discover the bar"
     },
@@ -176,7 +176,7 @@
     "manifesto": {
       "eyebrow": "Breakfast",
       "title": "First the slopes and trails. Before that, breakfast.",
-      "text": "A mountain day starts here: a quiet table, something good and time to take it easy. Choose bed and breakfast or half board."
+      "text": "A mountain day starts here: a quiet table, something good and time to take it easy. Choose bed and breakfast or half board: in the evening, for garnì guests only, a buffet dinner with salads, two first courses, two main courses and dessert."
     },
     "room": {
       "eyebrow": "The room",
@@ -207,7 +207,7 @@
     "manifesto": {
       "eyebrow": "Open to everyone",
       "title": "A break on the square, at the right time.",
-      "text": "Bottega Moderna is the bar on the garnì's ground floor. You don't need to be our guest: stop by for a morning coffee, a break after the slopes or trails, or a drink in the evening."
+      "text": "Bottega Moderna is the bar on the garnì's ground floor. You don't need to be our guest: stop by for a morning coffee, a break after the slopes or trails, or an aperitivo in the evening."
     },
     "pillars": [
       {
@@ -215,8 +215,8 @@
         "text": "From 7:30, for coffee and a break before or after skiing."
       },
       {
-        "title": "Evening",
-        "text": "Until 22:00, to unwind after the day and toast on the square."
+        "title": "Aperitivo",
+        "text": "Back from your day, a glass of wine or a spritz on the square, until 22:00."
       },
       {
         "title": "Every day",

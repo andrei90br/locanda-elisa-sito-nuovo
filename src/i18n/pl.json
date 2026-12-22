@@ -48,7 +48,7 @@
     "hero": {
       "eyebrow": "Dimaro Folgarida · Val di Sole · Trentino",
       "title": "W centrum Dimaro, 5 minut od stoków narciarskich.",
-      "lead": "15 pokoi dwu-, trzy- i czteroosobowych z prywatną łazienką przy Piazza Centrale w Dimaro Folgarida: skibus zawiezie Cię na stok w 5 minut. Śniadanie i nasz bar Bottega Moderna na parterze."
+      "lead": "15 pokoi dwu-, trzy- i czteroosobowych z prywatną łazienką przy Piazza Centrale w Dimaro Folgarida: skibus zawiezie Cię na stok w 5 minut. Przyjmiemy Cię jak u siebie w domu, a na parterze czeka nasz bar Bottega Moderna, od porannej kawy po aperitivo."
     },
     "proof": [
       {
@@ -60,12 +60,12 @@
         "text": "Skibusem z centrum Dimaro"
       },
       {
-        "title": "Śniadanie",
-        "text": "Lub opcja z obiadokolacją, jak wolisz"
+        "title": "Gościnność",
+        "text": "Zameldowanie od 14:00 do 23:00 i podpowiedzi o stokach i szlakach"
       },
       {
         "title": "Bar Bottega Moderna",
-        "text": "Codziennie, otwarty także dla gości z zewnątrz"
+        "text": "Od kawy po aperitivo, codziennie od 7:30 do 22:00"
       }
     ],
     "intro": {
@@ -76,7 +76,7 @@
     "stay": {
       "eyebrow": "Pokoje",
       "title": "Proste i drewniane, w stylu Trentino.",
-      "text": "Pokoje dwu-, trzy- i czteroosobowe z drewnianymi belkami i meblami, prywatną łazienką z wanną lub prysznicem, TV i Wi-Fi. Ze śniadaniem lub z obiadokolacją.",
+      "text": "Pokoje dwu-, trzy- i czteroosobowe z drewnianymi belkami i meblami, prywatną łazienką z wanną lub prysznicem, TV i Wi-Fi. Ze śniadaniem lub z obiadokolacją w formie bufetu, tylko dla naszych gości.",
       "cta": "Zobacz pokoje"
     },
     "breakfast": {
@@ -87,8 +87,8 @@
     },
     "bar": {
       "eyebrow": "Bar Bottega Moderna",
-      "title": "Nasz bar, otwarty dla wszystkich.",
-      "text": "Na parterze znajduje się Bottega Moderna, bar naszego garnì: kawa rano, przerwa po nartach, drink wieczorem. Otwarty codziennie, także dla osób, które u nas nie nocują.",
+      "title": "Od kawy po aperitivo, każdego dnia.",
+      "text": "Na parterze znajduje się Bottega Moderna, bar naszego garnì: kawa rano, przerwa po nartach i aperitivo wieczorem, z kieliszkiem wina albo spritzem. Otwarty codziennie, także dla osób, które u nas nie nocują.",
       "note": "Codziennie 7:30 – 22:00",
       "cta": "Zobacz bar"
     },
@@ -176,7 +176,7 @@
     "manifesto": {
       "eyebrow": "Śniadanie",
       "title": "Najpierw stoki i szlaki. A przed nimi śniadanie.",
-      "text": "Górski dzień zaczyna się tutaj: spokojny stolik, coś dobrego i czas, by się nie spieszyć. Wybierz opcję ze śniadaniem lub z obiadokolacją."
+      "text": "Górski dzień zaczyna się tutaj: spokojny stolik, coś dobrego i czas, by się nie spieszyć. Wybierz opcję ze śniadaniem lub z obiadokolacją: wieczorem, tylko dla gości garnì, bufet z sałatkami, dwoma pierwszymi daniami, dwoma drugimi daniami i deserem."
     },
     "room": {
       "eyebrow": "Sala",
@@ -207,7 +207,7 @@
     "manifesto": {
       "eyebrow": "Otwarty dla wszystkich",
       "title": "Przerwa na placu, o każdej porze.",
-      "text": "Bottega Moderna to bar na parterze naszego garnì. Nie musisz być naszym gościem: wpadnij na poranną kawę, przerwę po stoku lub szlaku albo na drinka wieczorem."
+      "text": "Bottega Moderna to bar na parterze naszego garnì. Nie musisz być naszym gościem: wpadnij na poranną kawę, przerwę po stoku lub szlaku albo na aperitivo wieczorem."
     },
     "pillars": [
       {
@@ -215,8 +215,8 @@
         "text": "Od 7:30, na kawę i przerwę przed nartami lub po nich."
       },
       {
-        "title": "Wieczorem",
-        "text": "Do 22:00, by odpocząć po całym dniu i wznieść toast na placu."
+        "title": "Aperitivo",
+        "text": "Po powrocie z gór kieliszek wina albo spritz na placu, do 22:00."
       },
       {
         "title": "Codziennie",
