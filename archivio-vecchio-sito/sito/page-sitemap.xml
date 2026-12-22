@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//locandaelisa.it/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+	<url>
+		<loc>https://locandaelisa.it/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/" />
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/" />
+		<lastmod>2026-09-07T14:55:21+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/03/132-Locanda-Elisa-Dic-2023-jpg.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Locanda-Elisa-marchio-colore.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Indicazioni.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Business-Locanda-Elisa-2.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/bistrot.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/en/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/" />
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/" />
+		<lastmod>2026-09-07T17:02:39+02:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/03/132-Locanda-Elisa-Dic-2023-jpg.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Locanda-Elisa-marchio-colore.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Indicazioni.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Business-Locanda-Elisa-2.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/bistrot.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/de/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/" />
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/" />
+		<lastmod>2026-09-07T17:04:33+02:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/03/132-Locanda-Elisa-Dic-2023-jpg.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Locanda-Elisa-marchio-colore.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Indicazioni.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Business-Locanda-Elisa-2.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/bistrot.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/privacy-policy/</loc>
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/privacy-policy/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/privacy-policy/" />
+		<lastmod>2022-06-14T14:37:30+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/cookie-policy/</loc>
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/cookie-policy/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/cookie-policy/" />
+		<lastmod>2022-06-14T15:04:58+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/grazie/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/danke/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/thank-you/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/grazie/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/grazie/" />
+		<lastmod>2022-06-17T12:34:27+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/en/thank-you/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/danke/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/thank-you/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/grazie/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/grazie/" />
+		<lastmod>2022-07-13T09:51:48+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/de/danke/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/danke/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/thank-you/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/grazie/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/grazie/" />
+		<lastmod>2022-07-13T09:52:00+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/appartamenti/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/zimmer/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/apartments/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/appartamenti/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/appartamenti/" />
+		<lastmod>2023-12-18T09:20:41+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/en/apartments/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/zimmer/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/apartments/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/appartamenti/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/appartamenti/" />
+		<lastmod>2023-12-18T09:21:09+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/de/zimmer/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/zimmer/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/apartments/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/appartamenti/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/appartamenti/" />
+		<lastmod>2023-12-18T09:21:20+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/appartamenti-e-camere/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/unterkunft-im-val-di-sole/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/accomodations/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/appartamenti-e-camere/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/appartamenti-e-camere/" />
+		<lastmod>2024-03-28T11:11:51+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/03/180-Locanda-Elisa-Dic-2023-1-jpg.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/de/unterkunft-im-val-di-sole/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/unterkunft-im-val-di-sole/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/accomodations/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/appartamenti-e-camere/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/appartamenti-e-camere/" />
+		<lastmod>2024-03-28T11:11:52+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/03/180-Locanda-Elisa-Dic-2023-1-jpg.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/en/accomodations/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/unterkunft-im-val-di-sole/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/accomodations/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/appartamenti-e-camere/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/appartamenti-e-camere/" />
+		<lastmod>2024-03-28T11:11:53+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/03/180-Locanda-Elisa-Dic-2023-1-jpg.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/camere/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/zimmer-2/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/bedrooms/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/camere/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/camere/" />
+		<lastmod>2024-03-28T11:12:38+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/en/bedrooms/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/zimmer-2/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/bedrooms/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/camere/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/camere/" />
+		<lastmod>2024-03-28T11:25:07+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/de/zimmer-2/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/zimmer-2/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/bedrooms/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/camere/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/camere/" />
+		<lastmod>2024-03-28T11:26:02+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/camere.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/contatti/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/kontakte/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/contacts/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/contatti/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/contatti/" />
+		<lastmod>2024-09-23T06:31:12+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/en/contacts/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/kontakte/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/contacts/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/contatti/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/contatti/" />
+		<lastmod>2024-09-23T06:38:15+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/de/kontakte/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/kontakte/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/contacts/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/contatti/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/contatti/" />
+		<lastmod>2024-09-23T06:38:24+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/il-bistrot/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/das-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/the-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/il-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/il-bistrot/" />
+		<lastmod>2026-09-07T14:58:05+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/bistrot.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2025/12/Cena-Capodanno-2025-774x1024.jpeg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/img-prodotti-genuini.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Menu.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Asporto-e-consegna-a-domicilio.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/07/servizio-giardino-eventi.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Business-Locanda-Elisa-2.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/01/161-Locanda-Elisa-Dic-2023-jpg.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/de/das-bistrot/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/das-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/the-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/il-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/il-bistrot/" />
+		<lastmod>2026-09-07T15:07:55+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/bistrot.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2025/12/Cena-Capodanno-2025-774x1024.jpeg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/img-prodotti-genuini.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Menu.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Asporto-e-consegna-a-domicilio.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/07/servizio-giardino-eventi.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Business-Locanda-Elisa-2.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/01/161-Locanda-Elisa-Dic-2023-jpg.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://locandaelisa.it/en/the-bistrot/</loc>
+		<xhtml:link rel="alternate" hreflang="de" href="https://locandaelisa.it/de/das-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="en" href="https://locandaelisa.it/en/the-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="it" href="https://locandaelisa.it/il-bistrot/" />
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://locandaelisa.it/il-bistrot/" />
+		<lastmod>2026-09-07T15:21:22+00:00</lastmod>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/bistrot.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2025/12/Cena-Capodanno-2025-774x1024.jpeg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/img-prodotti-genuini.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Menu.svg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Asporto-e-consegna-a-domicilio.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/07/servizio-giardino-eventi.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2022/06/Business-Locanda-Elisa-2.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://locandaelisa.it/wp-content/uploads/2024/01/161-Locanda-Elisa-Dic-2023-jpg.webp</image:loc>
+		</image:image>
+	</url>
+</urlset>
+<!-- XML Sitemap generated by Yoast SEO -->
