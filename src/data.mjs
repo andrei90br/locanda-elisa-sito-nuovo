@@ -25,7 +25,8 @@ const OLD = 'https://locandaelisa.it/wp-content/uploads/';
 
 // Foto: percorsi locali (assets/...) o indirizzi completi
 export const IMG = {
-  hero: 'assets/img/ingresso-garni.webp',
+  // Foto home: facciata di notte ritoccata (insegne nuove, auto tolte tranne quella davanti al bar), Andrei 2026-12-22
+  hero: 'assets/img/facciata-notte.webp',
   breakfast: 'assets/img/sala-colazione.webp',
   croissant: 'assets/img/colazione-croissant.webp',
   // Sala con tavola lunga apparecchiata (foto di Andrei, persona sullo sfondo tolta ritagliando il bordo destro)
