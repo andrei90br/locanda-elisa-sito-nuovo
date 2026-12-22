@@ -48,7 +48,7 @@
     "hero": {
       "eyebrow": "Dimaro Folgarida · Val di Sole · Trentino",
       "title": "In centro a Dimaro, a 5 minuti dalle piste da sci.",
-      "lead": "15 camere doppie, triple e quadruple con bagno privato in Piazza Centrale a Dimaro Folgarida: lo skibus ti porta sulle piste in 5 minuti. Colazione e il nostro bar Bottega Moderna al piano terra."
+      "lead": "15 camere doppie, triple e quadruple con bagno privato in Piazza Centrale a Dimaro Folgarida: lo skibus ti porta sulle piste in 5 minuti. Ti accogliamo come a casa e al piano terra c'è il nostro bar Bottega Moderna, dal caffè all'aperitivo."
     },
     "proof": [
       {
@@ -60,12 +60,12 @@
         "text": "Con lo skibus, dal centro di Dimaro"
       },
       {
-        "title": "Colazione",
-        "text": "Oppure mezza pensione, come preferisci"
+        "title": "Accoglienza",
+        "text": "Check-in dalle 14 alle 23 e consigli su piste e sentieri"
       },
       {
         "title": "Bar Bottega Moderna",
-        "text": "Tutti i giorni, aperto anche al pubblico"
+        "text": "Dal caffè all'aperitivo, tutti i giorni dalle 7:30 alle 22"
       }
     ],
     "intro": {
@@ -76,7 +76,7 @@
     "stay": {
       "eyebrow": "Le camere",
       "title": "Semplicità e legno, tipicamente trentini.",
-      "text": "Camere doppie, triple e quadruple, con travi a vista e mobili in legno, bagno privato con vasca o doccia, TV e Wi-Fi. Pernottamento con colazione o mezza pensione.",
+      "text": "Camere doppie, triple e quadruple, con travi a vista e mobili in legno, bagno privato con vasca o doccia, TV e Wi-Fi. Pernottamento con colazione oppure mezza pensione, con la cena a buffet riservata agli ospiti.",
       "cta": "Scopri le camere"
     },
     "breakfast": {
@@ -87,8 +87,8 @@
     },
     "bar": {
       "eyebrow": "Bar Bottega Moderna",
-      "title": "Il nostro bar, aperto a tutti.",
-      "text": "Al piano terra c'è Bottega Moderna, il bar del garnì: un caffè al mattino, una pausa dopo le piste, un drink la sera. Aperto tutti i giorni, anche a chi non dorme da noi.",
+      "title": "Dal caffè all'aperitivo, ogni giorno.",
+      "text": "Al piano terra c'è Bottega Moderna, il bar del garnì: il caffè al mattino, una pausa dopo le piste e l'aperitivo la sera, con un calice di vino o uno spritz. Aperto tutti i giorni, anche a chi non dorme da noi.",
       "note": "Tutti i giorni 7:30 – 22:00",
       "cta": "Scopri il bar"
     },
@@ -176,7 +176,7 @@
     "manifesto": {
       "eyebrow": "Colazione",
       "title": "Prima le piste e i sentieri. Prima ancora, la colazione.",
-      "text": "La giornata in montagna parte da qui: un tavolo tranquillo, qualcosa di buono e il tempo di fare con calma. Puoi scegliere il pernottamento con colazione o la mezza pensione."
+      "text": "La giornata in montagna parte da qui: un tavolo tranquillo, qualcosa di buono e il tempo di fare con calma. Puoi scegliere il pernottamento con colazione o la mezza pensione: la sera, solo per gli ospiti del garnì, cena a buffet con insalate, due primi, due secondi e il dolce."
     },
     "room": {
       "eyebrow": "La sala",
@@ -207,7 +207,7 @@
     "manifesto": {
       "eyebrow": "Aperto a tutti",
       "title": "Una pausa in piazza, a ogni ora giusta.",
-      "text": "Bottega Moderna è il bar al piano terra del garnì. Non serve essere nostri ospiti: passa per un caffè al mattino, una pausa dopo le piste o i sentieri, o un drink la sera."
+      "text": "Bottega Moderna è il bar al piano terra del garnì. Non serve essere nostri ospiti: passa per un caffè al mattino, una pausa dopo le piste o i sentieri, o l'aperitivo la sera."
     },
     "pillars": [
       {
@@ -215,8 +215,8 @@
         "text": "Dalle 7:30, per il caffè e una pausa prima o dopo le piste."
       },
       {
-        "title": "Sera",
-        "text": "Fino alle 22:00, per rientrare dalla giornata e brindare in piazza."
+        "title": "Aperitivo",
+        "text": "Al rientro dalla giornata, un calice o uno spritz in piazza, fino alle 22:00."
       },
       {
         "title": "Tutti i giorni",
