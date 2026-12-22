@@ -1,0 +1,43 @@
+name: Archivio vecchio sito (temporaneo)
+
+on:
+  push:
+    branches: [archivio-temp]
+    paths: [.github/workflows/archivio-temp.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica locandaelisa.it
+        run: |
+          mkdir -p dl && cd dl
+          set +e
+          for start in https://www.locandaelisa.it/ https://www.locandaelisa.it/en/ https://www.locandaelisa.it/de/ https://www.locandaelisa.it/sitemap_index.xml https://www.locandaelisa.it/wp-sitemap.xml; do
+            wget --mirror --page-requisites --adjust-extension --convert-links \
+              --restrict-file-names=windows -e robots=off --wait=0.3 --tries=3 --timeout=30 \
+              --domains=locandaelisa.it,www.locandaelisa.it \
+              --reject-regex '(/feed/|/wp-json/|xmlrpc|/comments/|\?replytocom=|\?s=|/wp-admin/|/wp-login|\?p=|/embed/)' \
+              --user-agent='Mozilla/5.0 (archivio Garni della Locanda)' \
+              -a ../wget.log "$start"
+          done
+          echo "wget finished"
+          cd ..
+          du -sh dl; find dl -type f | wc -l
+          find dl -type f -size +50M -print -delete
+      - name: Committa nella cartella archivio-vecchio-sito
+        run: |
+          rm -rf archivio-vecchio-sito
+          mkdir -p archivio-vecchio-sito
+          mv dl archivio-vecchio-sito/sito
+          grep -E 'ERROR' wget.log > archivio-vecchio-sito/errori-download.txt || true
+          grep -E '^--[0-9]' wget.log | awk '{print $3}' | sort -u > archivio-vecchio-sito/url-scaricati.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add archivio-vecchio-sito
+          git commit -q -m "Archivio del vecchio sito locandaelisa.it ($(date -u +%Y-%m-%d))"
+          git push origin HEAD:archivio-temp
