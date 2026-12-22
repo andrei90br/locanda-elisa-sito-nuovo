@@ -121,3 +121,12 @@ h1 { font-size: clamp(2.5rem, 5.4vw, 4.4rem); }
     background: linear-gradient(180deg, rgba(31,59,48,0) 55%, rgba(31,59,48,.7) 80%, var(--pine) 100%), var(--bg3, var(--bg)) center 62% / cover no-repeat; }
   .hero-home .hero-inner { padding-top: 8px; }
 }
+/* Schermi larghi: il testo della hero sta nella sua metà, allineato al logo, senza vuoti
+   (richiesta di Andrei 2026-12-22). Pagine: testo 48% | foto 52%. Home: testo 40% | foto 60%. */
+@media (min-width: 1500px) { :root { --wrap: 1360px; } }
+@media (min-width: 1800px) { :root { --wrap: 1600px; } }
+@media (min-width: 861px) {
+  .hero .hero-inner { width: 48%; margin: 0; padding-right: 40px; padding-left: calc((100vw - min(100vw - 32px, var(--wrap))) / 2); }
+  .hero .hero-inner > *, .hero .hero-inner .lead, .hero h1 { max-width: 640px; }
+  .hero-home .hero-inner { width: 42%; }
+}
