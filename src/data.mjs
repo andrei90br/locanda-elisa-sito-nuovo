@@ -31,7 +31,8 @@ export const IMG = {
   // Sala con tavola lunga apparecchiata (foto di Andrei, persona sullo sfondo tolta ritagliando il bordo destro)
   table: 'assets/img/sala-tavola-apparecchiata.webp',
   bar: 'assets/img/ingresso-bottega-moderna.webp',
-  rooms: OLD + '2024/01/072-Locanda-Elisa-Dic-2023-jpg.webp',
+  // Foto principale pagina camere: camera doppia (Andrei 2026-12-22, prima era il bagno 072)
+  rooms: OLD + '2024/01/063-Locanda-Elisa-Dic-2023-1-jpg.webp',
   view: OLD + '2024/01/076-Locanda-Elisa-Dic-2023-jpg.webp',
 };
 
