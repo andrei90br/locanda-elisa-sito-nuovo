@@ -95,6 +95,9 @@ address { font-style: normal; margin: 0 0 1.2em; }
 .hero .lead { color: rgba(255,255,255,.92); max-width: 60ch; }
 .hero .eyebrow { color: #e7caa2; }
 .hero-home { min-height: min(86vh, 820px); }
+/* home: foto intera (contain) sopra la stessa foto sfocata che riempie i lati */
+.hero-home { background-image: var(--bg), var(--bg2, none); background-size: contain, cover; background-position: right center, center; background-repeat: no-repeat; }
+@media (max-width: 900px) { .hero-home { background-position: center 30%, center; } }
 .hero-home .hero-inner { padding-bottom: 130px; }
 .hero-page { min-height: 60vh; }
 .hero-bar { min-height: max(60vh, calc(9.8vw + 390px)); } /* spazio per l'insegna "Bottega Moderna" sopra il testo */
